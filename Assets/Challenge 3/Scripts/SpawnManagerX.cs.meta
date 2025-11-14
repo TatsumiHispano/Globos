@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6ce26e6539c8b45f0aff009711deae77
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146045
+  packageName: Create with Code | Challenge 3 - Balloons, Bombs, and Booleans
+  packageVersion: 1.0
+  assetPath: Assets/Challenge 3/Scripts/SpawnManagerX.cs
+  uploadId: 326630

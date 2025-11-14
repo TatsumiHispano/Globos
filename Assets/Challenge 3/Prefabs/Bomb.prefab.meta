@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1db47c5ef25154fb1806822c25335042
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146045
+  packageName: Create with Code | Challenge 3 - Balloons, Bombs, and Booleans
+  packageVersion: 1.0
+  assetPath: Assets/Challenge 3/Prefabs/Bomb.prefab
+  uploadId: 326630

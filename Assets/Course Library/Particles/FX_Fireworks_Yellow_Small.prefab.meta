@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6586ff0f14125534cae2f5d8f04b7871
+timeCreated: 1467155436
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146045
+  packageName: Create with Code | Challenge 3 - Balloons, Bombs, and Booleans
+  packageVersion: 1.0
+  assetPath: Assets/Course Library/Particles/FX_Fireworks_Yellow_Small.prefab
+  uploadId: 326630
